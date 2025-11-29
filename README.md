@@ -1,1 +1,2 @@
-# obyfatelek2.0
+# Obywatelek
+Projekt ... (skrócone)
